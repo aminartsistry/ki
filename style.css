@@ -1,13 +1,15 @@
-/* General Styles */
 body {
-    font-family: sans-serif;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
     margin: 0;
-    background-color: #f4f4f9;
-    color: #333;
+    background-color: #141414;
+    color: #fff;
     display: flex;
     justify-content: center;
     align-items: center;
     min-height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(https://assets.nflxext.com/ffe/siteui/vlv3/a0-42-832-85fe-40b5-85a8/5c308d67-5412-4a7c-9b57-a9f4e4a8a6e6/US-en-20220801-popsignuptwoweeks-perspective_alpha_website_large.jpg);
+    background-size: cover;
+    background-position: center;
 }
 
 .container {
@@ -15,68 +17,84 @@ body {
 }
 
 .form-container {
-    background: #fff;
-    padding: 40px;
-    border-radius: 10px;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    background: rgba(0, 0, 0, 0.75);
+    padding: 60px;
+    border-radius: 4px;
     width: 320px;
+    max-width: 100%;
 }
 
 h1 {
-    color: #00a896;
-    margin-bottom: 20px;
+    color: #fff;
+    margin-bottom: 28px;
+    font-size: 32px;
+    font-weight: 700;
+    text-align: left;
 }
 
 .input-group {
-    margin-bottom: 20px;
+    margin-bottom: 16px;
     text-align: left;
 }
 
 label {
-    display: block;
-    margin-bottom: 5px;
-    color: #555;
+    display: none; /* Netflix doesn't use labels, but placeholders */
 }
 
 input[type="email"],
 input[type="password"],
 input[type="text"] {
     width: 100%;
-    padding: 10px;
-    border: 1px solid #ddd;
-    border-radius: 5px;
+    padding: 16px 20px;
+    border: 1px solid #333;
+    border-radius: 4px;
     box-sizing: border-box;
-    transition: border-color 0.3s;
+    background-color: #333;
+    color: #fff;
+    font-size: 16px;
+}
+
+input[type="email"]::placeholder,
+input[type="password"]::placeholder,
+input[type="text"]::placeholder {
+    color: #8c8c8c;
 }
 
 input[type="email"]:focus,
 input[type="password"]:focus,
 input[type="text"]:focus {
-    border-color: #00a896;
+    background-color: #454545;
     outline: none;
 }
 
 .btn {
     width: 100%;
-    padding: 10px;
-    background-color: #0077b6;
+    padding: 16px;
+    background-color: #e50914;
     color: white;
     border: none;
-    border-radius: 5px;
+    border-radius: 4px;
     cursor: pointer;
+    font-size: 16px;
+    font-weight: 700;
+    margin-top: 24px;
+    margin-bottom: 12px;
     transition: background-color 0.3s;
 }
 
 .btn:hover {
-    background-color: #023e8a;
+    background-color: #f6121d;
 }
 
 p {
-    margin-top: 20px;
+    margin-top: 16px;
+    color: #b3b3b3;
+    font-size: 16px;
+    text-align: left;
 }
 
 a {
-    color: #0077b6;
+    color: #fff;
     text-decoration: none;
 }
 
